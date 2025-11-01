@@ -44,6 +44,26 @@ Built with ❤️ using [BrowserUse](https://github.com/browser-use/browser-use)
 
 Watch WhatPeopleWant discover discussions about your product, post contextually relevant comments, and notify you when engagement spikes.
 
+### 🎯 Live Hacker News Discussions
+
+See how WhatPeopleWant identifies and engages with relevant conversations happening on Hacker News:
+
+<img src="assets/hn-discussions.png" alt="Hacker News discussions discovered by WhatPeopleWant" width="800">
+
+### 🌐 Browser Automation in Action
+
+Watch the agent use BrowserUse to autonomously navigate and interact with online discussions, crafting contextual responses:
+
+[Watch Video](assets/BrowserUse-Invocation.mp4)
+
+### 📊 Exosphere Dashboard Overview
+
+Monitor your agent's activity, view engagement metrics, and track discovered opportunities through the Exosphere dashboard:
+
+[Watch Video](assets/Exosphere-Dashboard.mp4)
+
+
+
 _“Founders shouldn’t chase conversations.
 Let your agent create them.”_
 
